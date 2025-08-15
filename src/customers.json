@@ -1,0 +1,31 @@
+[
+  {
+    "id": "1lk4-32s9-dj3l",
+    "name": "John",
+    "lastName": "Doe",
+    "loyaltyPoints": 1500,
+    "orders": 4,
+    "email": "john.doe@gmail.com",
+    "phone": "+1234567890"
+  },
+  {
+    "id": "2mn5-67p8-qw4e",
+    "name": "Jane",
+    "lastName": "Smith",
+    "loyaltyPoints": 2500,
+    "orders": 10,
+    "email": "jane.smith@gmail.com",
+    "phone": "+0987654321"
+  },
+  {
+    "id": "3op6-89r0-ty5u",
+    "name": "Alice",
+    "lastName": "Johnson",
+    "loyaltyPoints": 920,
+    "orders": 3,
+    "email": "alice.johnson@gmail.com",
+    "phone": "+1122334455"
+  }
+]
+
+  
