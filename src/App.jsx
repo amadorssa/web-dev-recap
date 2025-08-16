@@ -4,6 +4,51 @@ import customers from './customers.json'
 function App() {
   return (
     <>
+      <form className='form'> 
+        <div className="field-group">
+          <label>Nombre</label>
+          <input
+            type="text"
+            name="name"
+            className="input"
+          />
+        </div>
+
+        <div className="field-group">
+          <label>Apellido</label>
+          <input
+            type="text"
+            name="lastName"
+            className="input"
+          />
+        </div>
+        
+        <div className="field-group">
+          <label>Correo</label>
+          <input
+            type="email"
+            name="email"
+            className="input"
+          />
+        </div>
+
+        <div className="field-group">
+          <label>Teléfono</label>
+          <input
+            type="tel"
+            name="phone"
+            className="input"
+          />
+        </div>
+      
+        <button
+          type="submit"
+          className="button"
+        >
+          Guardar Usuario
+        </button>
+      </form>
+    
       <h1 className='header'>
         Customer orders
       </h1>

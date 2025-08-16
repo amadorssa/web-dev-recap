@@ -35,7 +35,8 @@ button {
   padding: 0.6em 1.2em;
   font-size: 1em;
   font-weight: 500;
-  background-color: #1a1a1a;
+  background-color: royalblue;
+  color: white;
   cursor: pointer;
   transition: border-color 0.25s;
 }
@@ -67,12 +68,8 @@ button:focus-visible {
   flex-direction: column;
   margin: 20px;
   gap: 20px;
-}
-
-@media (min-width: 480px) {
-  .orders {
-    max-width: 25%;
-  }
+  max-width: 25%;
+  min-width: 300px;
 }
 
 .card {
@@ -119,4 +116,27 @@ button:focus-visible {
 .value {
   font-size: 1em;
   color: #333;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  margin-top: 20px;
+  gap: 20px;
+  align-items: flex-start;
+
+}
+
+.field-group {
+  display: flex;
+  gap: 10px;
+}
+
+.input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1em;
+
 }
